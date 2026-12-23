@@ -1,8 +1,8 @@
 # makefun-washing-machine-sock
 
 [![make.fun bounty](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
-[![rank](https://make.fun/badge/rank/xsrazy/makefun-washing-machine-sock.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
-[![reward](https://make.fun/badge/reward/xsrazy/makefun-washing-machine-sock.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/xsrazy/makefun-washing-machine-sock/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/xsrazy/makefun-washing-machine-sock/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
 
 Entry for the make.fun bounty
 [The funniest one-line excuse your washing machine would give for eating a sock](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf).
